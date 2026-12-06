@@ -1,0 +1,11 @@
+constant: van-der-waerden-7-4
+bound: lower
+value: 10853
+kind: witness
+witness:
+  format: coloring
+  file: van-der-waerden-7-4-lower-10853.txt
+submitted_by: InfinitySpeed
+date: 2026-12-06
+notes: >-
+  Extension of Luca Amaru's 10,844-position seven-colour witness using local constraint propagation and backtracking on added and released positions. Search and dual check performed using OpenAI ChatGPT Work.
